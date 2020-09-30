@@ -13,3 +13,5 @@ Was Du dafür tun musst?
 Nicht viel!  
 Installiere einfach die BETA-Version unserer App und probiere sie fleißig aus.
 Fällt Dir dabei irgendwas auf, erstelle einfach ein **Issue** hier auf GitHub und wir kümmern uns darum. Auch wenn Du einen Verbesserungs-Vorschlag hast oder Du Dir eine bestimmte Funktion wünscht, kannst Du dies auf dieser Plattform tun.
+
+=> [Wie installiere ich die App](https://github.com/ostertun/RegattenApp/wiki/App-installieren)
