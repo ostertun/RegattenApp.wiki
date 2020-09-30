@@ -6,8 +6,8 @@ Zu allererst musst Du ein Konto auf GitHub erstellen (außer natürlich, Du hast
 
 Nachdem Du Deine Email-Adresse bestätigt hast (GitHub schickt Dir eine Email mit einem Link), kannst Du wieder hierher zurückkehren und Dein Issue erstellen. Klicke dazu einfach im Issue-Tab auf _New Issue_. Danach kannst Du eine der Vorlagen auswählen. Diese sind sehr hilfreich, da Du genau sehen kannst, was wir für Informationen von Dir brauchen.
 
-Fülle dann in der Vorlage die nötigen Informationen aus. Auch wenn die Vorlagen auf Englisch sind, darfst Du den Fehler / Verbesserungsvorschlag natürlich gerne auch auf deutsch beschreiben. Die Versionsnummer Deiner App findest Du im Developer-Menü. Kennst Du bestimmte Parameter nicht, lasse sie einfach weg. Sollten wir weitere Informationen benötigen, kontaktieren wir Dich über GitHub. (Du solltest per Email über Änderungen am Issue informiert werden)
+Fülle dann in der Vorlage die nötigen Informationen aus. Auch wenn die Vorlagen auf Englisch sind, darfst Du den Fehler / Verbesserungsvorschlag natürlich gerne auch auf deutsch beschreiben. Die Versionsnummer Deiner App findest Du im [Developer-Menü](https://github.com/ostertun/RegattenApp/wiki/Developer-Men%C3%BC). Kennst Du bestimmte Parameter nicht, lasse sie einfach weg. Sollten wir weitere Informationen benötigen, kontaktieren wir Dich über GitHub. (Du solltest per Email über Änderungen am Issue informiert werden)
 
 Vielen Dank für Deine Unterstützung!
 
-_Hinweis: Wir haben Dir den GitHub Issue-Tab auch im Developer-Menü verlinkt_
+_Hinweis: Wir haben Dir den GitHub Issue-Tab auch im [Developer-Menü](https://github.com/ostertun/RegattenApp/wiki/Developer-Men%C3%BC) verlinkt_
