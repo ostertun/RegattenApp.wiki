@@ -3,3 +3,4 @@
   * [Ein Issue erstellen](https://github.com/ostertun/RegattenApp/wiki/Ein-Issue-erstellen)
 * [Developer Menü](https://github.com/ostertun/RegattenApp/wiki/Developer-Men%C3%BC)
 * [Push Benachrichtigungen](https://github.com/ostertun/RegattenApp/wiki/Push-Benachrichtigungen)
+* [FAQ](https://github.com/ostertun/RegattenApp/wiki/FAQ)
