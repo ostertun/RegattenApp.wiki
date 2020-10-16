@@ -18,3 +18,5 @@ Sei in Zukunft einer der ersten auf der Meldeliste, indem Du benachrichtigt wirs
 Diese Funktion steht entsprechend nur für die Regatten zur Verfügung, die in Deiner Saison-Planung gelistet sind.
 
 Du kannst die Einstellungen natürlich jederzeit ändern.
+
+=> [Noch Fragen? Antworten findest Du im FAQ](https://github.com/ostertun/RegattenApp/wiki/FAQ)
