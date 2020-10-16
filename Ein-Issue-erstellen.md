@@ -11,3 +11,5 @@ Fülle dann in der Vorlage die nötigen Informationen aus. Auch wenn die Vorlage
 Vielen Dank für Deine Unterstützung!
 
 _Hinweis: Wir haben Dir den GitHub Issue-Tab auch im [Developer-Menü](https://github.com/ostertun/RegattenApp/wiki/Developer-Men%C3%BC) verlinkt_
+
+=> [Infos zum Develover-Menü](https://github.com/ostertun/RegattenApp/wiki/Developer-Men%C3%BC)
