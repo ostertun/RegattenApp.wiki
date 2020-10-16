@@ -20,3 +20,5 @@ Dieser Button führt Dich direkt zum Formular für ein neuen Issue hier auf GitH
 
 ### Console anzeigen
 Die Console zeigt einige Debug-Informationen an. So lässt sich bei einem Fehler oft schnell die Ursache finden. Tritt ein Fehler auf, kannst Du gerne die Console öffnen und ein Screenshot Deinem Issue anfügen. Eigentlich dient die Console aber hauptsächlich uns, um Fehler-Ursachen auf die Spur zu kommen.
+
+=> [Push-Benachrichtigungen aktivieren](https://github.com/ostertun/RegattenApp/wiki/Push-Benachrichtigungen)
