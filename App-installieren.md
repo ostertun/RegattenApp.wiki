@@ -13,3 +13,5 @@ War die Installation erfolgreich, solltest Du die App jetzt auf deinem Home-Bild
 Viel Spaß beim Ausprobieren!
 
 _Solltest Du Probleme beim installieren haben, kontaktiere uns bitte. Wir helfen Dir gerne weiter._ [Kontakt](https://regatten.net/contact)
+
+=> [Wie erstelle ich ein Issue](https://github.com/ostertun/RegattenApp/wiki/Ein-Issue-erstellen)
