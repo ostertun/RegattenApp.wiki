@@ -78,6 +78,9 @@ Zur Verfügungn stehen:
 Zu den beiden Kanälen _Regatta verschoben_ und _Ergebnisse verfügbar_ kannst Du auswählen, ob wir Dich zu allen Regatten informieren sollen oder nur zu denen, die in Deiner Saison-Planung enthalten sind. Dazu musst Du natürlich angemeldet sein.  
 Die Melde-Erinnerungen beziehen sich immer nur auf "Deine" Regatten.
 
+### 7.4. Warum steht bei meinem iPhone bei den Benachrichtigungen "Not supported"?
+Leider hält Apple sich nicht an viele Web-Standards, so auch bei der Benachrichtigungs-API. Dadurch können wir momentan auf Apple-Geräten keine Benachrichtigungen zustellen. Wir arbeiten jedoch bereits an einer Lösung für dieses Problem.
+
 </details>
 
 ## 8. Immer noch Fragen?
