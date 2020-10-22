@@ -23,6 +23,7 @@ Wenn ein Fehler in der App auftritt, bitten wir Dich, anschließend diesen Butto
 Wurde der Fehlerbericht erfolgreich versandt, leiden wir Dich zur entsprechenden Seite auf GitHub um, sodass Du
 1. bei Bedarf weitere Informationen hinzufügen kannst (einfach einen Kommentar schreiben)
 2. wenn Du willst, die Benachrichtigungen bzgl. des Issues aktivieren kannst. Dadurch wirst Du per Email informiert, wenn wir weitere Informationen benötigen oder den Fehler behoben haben.
+
 :warning: Achtung: Damit der Fehlerbericht auch die benötigten Informationen enthält, musst Du ihn abschicken, direkt nachdem der Fehler aufgetreten ist. Lädst Du die Seite neu oder gehst auf eine andere Seite, werden die Informationen gelöscht.
 
 ### Console anzeigen
