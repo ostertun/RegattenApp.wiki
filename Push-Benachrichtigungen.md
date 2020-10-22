@@ -1,3 +1,7 @@
+:warning: Aktuell können wir auf iOS-Geräten keine Push-Benachrichtigungen zustellen. Wir arbeiten daran, dieses Problem möglichst schnell zu beheben.
+
+--------
+
 Unsere neue App unterstützt auch Push-Benachrichtigungen. So kannst Du Dich einfach informieren lassen, wenn Regatten verschoben werden oder Ergebnisse verfügbar sind. Auch bei neuen Mitteilungen über unser relativ neues News-System kannst Du benachrichtigt werden. Auch Melde-Erinnerungen kannst Du Dir schicken lassen.
 
 Zuerst musst Du die Benachrichtigungen aktivieren. Öffne dazu die App-Einstellungen (Zahnrad oben rechts) und wähle Benachrichtigungen.  
