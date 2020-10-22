@@ -5,6 +5,10 @@ Wenn das Ladesymbol auch nach langer Zeit noch nicht verschwindet, ist irgendwo 
 Nach etwa 10 Sekunden sollte ein Button "Fehlerbericht senden" auftauchen. Diesen kannst Du nun drücken und damit automatisch ein Issue hier auf GitHub erstellen, das auch gleich ein Fehler-Protokoll enthält.  
 Wurde der Fehler erfolgreich gemeldet, wirst Du zum erstellten Issue weitergeleitet. Bei Bedarf kannst jetzt noch weitere Informationen hinzufügen, indem Du einen Kommentar schreibst (dafür musst Du auf GitHub angemeldet sein)
 
+### 1.2. Es ist ein Fehler aufgetreten. Wie melde ich Ihn am besten?
+Tritt in der App ein Fehler auf, kannst Du hier auf GitHub ein Issue erstellen.  
+Noch besser ist, wenn Du direkt nachdem der Fehler aufgetreten ist, im Entwickler-Menü den Punkt Fehlerbericht senden wählst. Dadurch wird ebenfalls ein Issue erstellt, dieser enthält dann jedoch bereits ein Protokoll dessen, was zuletzt passiert ist. Mehr dazu findest Du [hier](https://github.com/ostertun/RegattenApp/wiki/Developer-Men%C3%BC#fehlerbericht-senden).
+
 ## 2. Ist Regatten.net kostenlos?
 Ja, Regatten.net inklusive der App ist komplett kostenlos. Keine versteckten Kosten, keine Werbung.
 
