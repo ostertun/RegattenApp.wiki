@@ -18,6 +18,13 @@ Auch diesen Button solltest Du nie benutzen müssen.
 ### Problem melden
 Dieser Button führt Dich direkt zum Formular für ein neuen Issue hier auf GitHub.
 
+### Fehlerbericht senden
+Wenn ein Fehler in der App auftritt, bitten wir Dich, anschließend diesen Button zu drücken. Dadurch wird automatisch ein Issue hier auf GitHub erstellt, der bereits einen Fehlerbericht enthält. Das ist für uns von großem Vorteil, da wir hierdurch deutlich besser nachvollziehen können, was genau schiefgelaufen ist.
+Wurde der Fehlerbericht erfolgreich versandt, leiden wir Dich zur entsprechenden Seite auf GitHub um, sodass Du
+1. bei Bedarf weitere Informationen hinzufügen kannst (einfach einen Kommentar schreiben)
+2. wenn Du willst, die Benachrichtigungen bzgl. des Issues aktivieren kannst. Dadurch wirst Du per Email informiert, wenn wir weitere Informationen benötigen oder den Fehler behoben haben.
+:warning: Achtung: Damit der Fehlerbericht auch die benötigten Informationen enthält, musst Du ihn abschicken, direkt nachdem der Fehler aufgetreten ist. Lädst Du die Seite neu oder gehst auf eine andere Seite, werden die Informationen gelöscht.
+
 ### Console anzeigen
 Die Console zeigt einige Debug-Informationen an. So lässt sich bei einem Fehler oft schnell die Ursache finden. Tritt ein Fehler auf, kannst Du gerne die Console öffnen und ein Screenshot Deinem Issue anfügen. Eigentlich dient die Console aber hauptsächlich uns, um Fehler-Ursachen auf die Spur zu kommen.
 
