@@ -7,7 +7,7 @@ Wurde der Fehler erfolgreich gemeldet, wirst Du zum erstellten Issue weitergelei
 
 ### 1.2. Es ist ein Fehler aufgetreten. Wie melde ich Ihn am besten?
 Tritt in der App ein Fehler auf, kannst Du hier auf GitHub ein Issue erstellen.  
-Noch besser ist, wenn Du direkt nachdem der Fehler aufgetreten ist, im Entwickler-Menü den Punkt Fehlerbericht senden wählst. Dadurch wird ebenfalls ein Issue erstellt, dieser enthält dann jedoch bereits ein Protokoll dessen, was zuletzt passiert ist. Mehr dazu findest Du [hier](https://github.com/ostertun/RegattenApp/wiki/Developer-Men%C3%BC#fehlerbericht-senden).
+Noch besser ist, wenn Du direkt nachdem der Fehler aufgetreten ist, im [Entwickler-Menü](https://github.com/ostertun/RegattenApp/wiki/Developer-Men%C3%BC) den Punkt Fehlerbericht senden wählst. Dadurch wird ebenfalls ein Issue erstellt, dieser enthält dann jedoch bereits ein Protokoll dessen, was zuletzt passiert ist. Mehr dazu findest Du [hier](https://github.com/ostertun/RegattenApp/wiki/Developer-Men%C3%BC#fehlerbericht-senden).
 
 ## 2. Ist Regatten.net kostenlos?
 Ja, Regatten.net inklusive der App ist komplett kostenlos. Keine versteckten Kosten, keine Werbung.
